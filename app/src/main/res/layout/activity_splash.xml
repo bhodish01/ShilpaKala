@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <ImageView
+        android:id="@+id/ivSplashBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sculpture_01"
+        android:alpha="0.35"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="bottom"
+        android:padding="36dp">
+
+        <TextView
+            android:id="@+id/tvSplashTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shilpa-Kala"
+            android:textSize="52sp"
+            android:textStyle="bold"
+            android:textColor="@color/gold"
+            android:letterSpacing="0.05"
+            android:fontFamily="serif"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SHOWCASE"
+            android:textSize="13sp"
+            android:textColor="@color/gold_light"
+            android:letterSpacing="0.35"
+            android:layout_marginTop="2dp"/>
+
+        <TextView
+            android:id="@+id/tvSplashTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Preserving Tradition,\nConnecting the World."
+            android:textSize="16sp"
+            android:textColor="@color/cream"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="56dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExploreGallery"
+            style="@style/GoldButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Explore Gallery"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/btnLearnMore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Learn More"
+            android:textColor="@color/cream"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:paddingTop="20dp"
+            android:paddingBottom="20dp"/>
+
+    </LinearLayout>
+</FrameLayout>

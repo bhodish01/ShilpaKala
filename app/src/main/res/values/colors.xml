@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#111010</color>
+    <color name="bg_card">#1E1C1C</color>
+    <color name="bg_surface">#2A2725</color>
+    <color name="gold">#C9A84C</color>
+    <color name="gold_light">#E8C87A</color>
+    <color name="cream">#F0E6D3</color>
+    <color name="text_secondary">#9E9690</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#2E2B28</color>
+</resources>
